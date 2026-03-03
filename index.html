@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Premium Weather App</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+<div id="weatherAnimation"></div>
+
+<div class="weather-app">
+
+  <!-- Search -->
+  <div class="search-box">
+    <input type="text" id="cityInput" placeholder="Search city...">
+    <button id="searchBtn">🔍</button>
+  </div>
+
+  <!-- City -->
+  <h2 id="city">Detecting location...</h2>
+  <p id="dateTime"></p>
+
+  <!-- Weather Icon -->
+  <img id="weatherIcon" src="" alt="icon">
+
+  <!-- Temperature -->
+  <h1 id="temp">--°C</h1>
+  <p id="condition">--</p>
+
+  <!-- Extra Info -->
+  <div class="info-row">
+    <div>
+      <p>Humidity</p>
+      <span id="humidity">--%</span>
+    </div>
+    <div>
+      <p>Wind</p>
+      <span id="wind">-- km/h</span>
+    </div>
+  </div>
+
+  <!-- Sunrise / Sunset -->
+  <div class="sun-row">
+    <div>
+      🌅 <span id="sunrise">--</span>
+    </div>
+    <div>
+      🌇 <span id="sunset">--</span>
+    </div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
